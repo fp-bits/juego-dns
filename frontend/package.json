@@ -11,5 +11,8 @@
     "eslint": "^8.3.0",
     "eslint-plugin-import": "^2.25.3",
     "tailwindcss": "^2.2.19"
+  },
+  "allowScripts": {
+    "esbuild@0.13.14": true
   }
 }
